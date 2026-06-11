@@ -1,0 +1,107 @@
+
+body {
+    font-family: sans-serif;
+    margin: 40px;
+}
+
+.tabla-examen {
+    display: grid;
+    grid-template-columns: 160px 1fr 220px;
+    border: 1px solid black;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.celda {
+    border: 1px solid black;
+    padding: 15px;
+    font-size: 13px;
+}
+
+.titulo {
+    grid-column: span 3;
+    text-align: center;
+    font-size: 16px;
+    padding: 8px;
+    font-weight: bold;
+}
+
+.pie {
+    grid-column: span 3;
+    text-align: center;
+    padding: 6px;
+}
+
+
+.menu {
+    text-align: center;
+}
+
+.texto-menu {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+
+.caja-boton {
+    border: 1px solid black;
+    padding: 6px;
+    margin: 8px auto;
+    width: 85%;
+    background-color: white;
+    cursor: pointer;
+    user-select: none;
+}
+
+.caja-boton:hover {
+    background-color: wheat;
+}
+
+
+.oculto {
+    display: none !important;
+}
+
+
+.publicidad {
+    text-align: left;
+}
+
+.texto-publi {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+.matriz-j {
+    display: grid;
+    grid-template-columns: repeat(5, 25px);
+    grid-template-rows: repeat(5, 25px);
+    gap: 0px;                
+    background-color: #fff;  
+    width: max-content;
+    margin-top: 15px;
+}
+
+.pixel {
+    background-color: #fff;
+}
+
+.pixel.amarillo {
+    background-color: #cdec40;
+}
+
+.cuadro-avatar {
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+.img-avatar {
+    width: 100px;      
+    height: 100px;
+    border-radius: 50%; 
+    object-fit: cover;  
+    border: 1px solid #000; 
+}
